@@ -53,6 +53,7 @@
 2gis_favorites_api_test/
 ├── README.md                   # Этот файл
 ├── TEST_CASES.md               # Спецификация тест-кейсов (со статусами)
+├── CHECK_LIST.md               # Чек-лист проверок
 ├── api_client.py               # Вспомогательный клиент для работы с API
 ├── test_favorites_api.py       # Автотесты на pytest
 ├── requirements.txt            # Зависимости
